@@ -19,6 +19,8 @@
 
   📑 **[ 10. Git Cheat Sheet]()**
 
+:blue_book: **[A. Meeting Schedule & Notes]()**
+
 
 :computer: **[We are live! Click here]()**
 
