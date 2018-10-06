@@ -6,9 +6,9 @@
 
 :love_letter: **[4. Memories Collected](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/4.-Memories-Collected)**
 
-:art: **[5. System Design](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/4.-System-Design-and-Mockups)**
+:art: **[5. System Design](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/5.-System-Design-and-Mockups)**
 
-:dart: **[6. Project Plan](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/5.-Project-Plan)**
+:dart: **[6. Project Plan](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/6.-Project-Plan)**
 
 :moneybag: **[7. Project Market Analysis]()**
 
