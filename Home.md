@@ -24,4 +24,3 @@
 
 :computer: **[We are live! Click here]()**
 
-`Talk is cheap. Show me the code!`
