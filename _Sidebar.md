@@ -19,7 +19,7 @@
 
   📑 **[ 10. Git Cheat Sheet]()**
 
-:blue_book: **[A. Meeting Schedule & Notes]()**
+:blue_book: **[A. Meeting Schedule & Notes](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/A.-Meetings-Schedule-&-Notes)**
 
 
 :computer: **[We are live! Click here]()**
