@@ -25,6 +25,8 @@
 
 :muscle: **[B. Weekly Effort](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/B.-Weekly-Effort)**
 
+:basketball: **[C. Team Details](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/C.-Team-Details)**
+
 
 :computer: **[We are live! Click here]()**
 
