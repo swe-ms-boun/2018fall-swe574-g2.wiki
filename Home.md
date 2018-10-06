@@ -8,20 +8,20 @@
 
 :love_letter: **[4. Memories Collected](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/4.-Memories-Collected)**
 
-:art: **[4. System Design](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/4.-System-Design-and-Mockups)**
+:art: **[5. System Design](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/4.-System-Design-and-Mockups)**
 
-:dart: **[5. Project Plan](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/5.-Project-Plan)**
+:dart: **[6. Project Plan](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/5.-Project-Plan)**
 
-:moneybag: **[6. Project Market Analysis]()**
+:moneybag: **[7. Project Market Analysis]()**
 
-:rocket: **[7. Project Complexity Analysis]()**
+:rocket: **[8. Project Complexity Analysis]()**
 
-:surfer: **[8. Team SWOT Analysis]()**
+:surfer: **[9. Team SWOT Analysis]()**
 
-:scroll:  **[ 9. Change Request Form]()**
+:scroll:  **[ 10. Change Request Form]()**
 
 
-  📑 **[ 10. Git Cheat Sheet](https://github.com/swe-ms-boun/2018fall-swe574-g2/blob/master/PDF%20Files/github-git-cheat-sheet.pdf)**
+  📑 **[ 11. Git Cheat Sheet](https://github.com/swe-ms-boun/2018fall-swe574-g2/blob/master/PDF%20Files/github-git-cheat-sheet.pdf)**
 
 :blue_book: **[A. Meeting Schedule & Notes](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/A.-Meetings-Schedule-&-Notes)**
 
@@ -31,6 +31,7 @@
 
 
 :computer: **[We are live! Click here]()**
+
 
 
 
