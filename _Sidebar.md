@@ -2,7 +2,7 @@
 
 :bar_chart: **[2. Project Requirements](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/2.-Project-Requirements-RSD)**
 
-:eyes: **[3. Memories Collected](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/3.-Memories-Collected)**
+:love_letter: **[3. Memories Collected](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/3.-Memories-Collected)**
 
 :art: **[4. System Design]()**
 
