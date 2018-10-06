@@ -4,7 +4,9 @@
 
 :bar_chart: **[2. Project Requirements](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/2.-Project-Requirements-RSD)**
 
-:love_letter: **[3. Memories Collected](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/3.-Memories-Collected)**
+:mag: **[3. Questions for Elicitation](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/3.-Questions-for-Elicitation)**
+
+:love_letter: **[4. Memories Collected](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/4.-Memories-Collected)**
 
 :art: **[4. System Design](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/4.-System-Design-and-Mockups)**
 
@@ -29,4 +31,6 @@
 
 
 :computer: **[We are live! Click here]()**
+
+
 
