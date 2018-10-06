@@ -6,7 +6,7 @@
 
 :art: **[4. System Design](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/4.-System-Design-and-Mockups)**
 
-:dart: **[5. Project Plan]()**
+:dart: **[5. Project Plan](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/5.-Project-Plan)**
 
 :moneybag: **[6. Project Market Analysis]()**
 
