@@ -5,10 +5,13 @@
 
 
 ## **Minutes of Meeting-2**
-Participants: Umut Seven, Mehmet Kağan Kayaalp, Deniz Güngör
-Date: 06.10.2018
-Time: 19:00 / 21:30
-Location: Kadıköy Bahariye-Starbucks
+**Participants:** Umut Seven, Mehmet Kağan Kayaalp, Deniz Güngör
+
+**Date:** 06.10.2018
+
+**Time:** 19:00 / 21:30
+
+**Location:** Kadıköy Bahariye-Starbucks
 
 **Decisions:**
 
