@@ -22,5 +22,6 @@ Location: Kadıköy Bahariye-Starbucks
 | 3  | Test research issue will be opened.| Deniz Güngör | 11.10.2018 | Open |
 | 3  | Requirements will be reviewed| Umut Seven & Deniz Güngör & Kağan Kayaalp & Alan Endersoy| 11.10.2018 | Open |
 
-http://i65.tinypic.com/2jajn9i.jpg
 
+
+<a href="https://ibb.co/hiiWZU"><img height="350" width="350" src="http://i65.tinypic.com/2jajn9i.jpg" alt="IMG_0213" border="0"></a>
