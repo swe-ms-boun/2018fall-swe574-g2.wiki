@@ -1,7 +1,7 @@
 | Meeting ID    | Date/Time           | Purpose of Meeting  | Notes/Decisions Taken |
 | ------------- | ------------------- | ------------------  | --------------------- |
-| 1             |  27/09/2018 9:30 PM | Brain Storming      | --------------------- | 
-| 2             |  06/10/2018 6:00 PM | --------------      | --------------------- | 
+| 1             |  27/09/2018 9:30 PM | Repo creation, project initiation | --------------------- | 
+| 2             |  06/10/2018 7:00 PM | Requirement Elicitation, brainstorming  | Please check the MoM-2 | 
 
 
 ## **Minutes of Meeting-2**
