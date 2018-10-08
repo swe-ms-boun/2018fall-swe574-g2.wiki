@@ -4,6 +4,23 @@
 | 2             |  06/10/2018 6:00 PM | --------------      | --------------------- | 
 
 
+## **Minutes of Meeting-2**
+Participants: Umut Seven, Mehmet Kağan Kayaalp, Deniz Güngör
+Date: 06.10.2018
+Time: 19:00 / 21:30
+Location: Kadıköy Bahariye-Starbucks
 
+**Decisions:**
 
+|#   | Action    | Responsible  | Deadline  | Status |
+| ---| --------- | ------------ |---------- |------- |
+| 1  | Relational DB will be used. Preparations will be done. | Yasser El Kabbout | 13.10.2018 | Open |
+| 2  | RFlusk will be used for web server. Preparations will be done for this. | Umut Seven & Kağan Kayaalp | 13.10.2018 | Open |
+| 3  | Plan will be  created.| Deniz Güngör | 11.10.2018 | Open |Deniz Güngör | 13.10.2018 | Open |
+| 3  | Travis will be used for CI tool. Preparations will be done. |Alan Endersoy  | 13.10.2018 | Open |
+| 3  | AWS will be used.| Alan Endersoy | 20.10.2018 | Open |Deniz Güngör | 13.10.2018 | Open |
+| 3  | Test research issue will be opened.| Deniz Güngör | 11.10.2018 | Open |
+| 3  | Requirements will be reviewed| Umut Seven & Deniz Güngör & Kağan Kayaalp & Alan Endersoy| 11.10.2018 | Open |
+
+http://i65.tinypic.com/2jajn9i.jpg
 
