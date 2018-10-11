@@ -18,7 +18,7 @@
 |#   | Action    | Responsible  | Deadline  | Status |
 | ---| --------- | ------------ |---------- |------- |
 | 1  | Relational DB will be used. Preparations will be done. | Yasser El Kabbout | 13.10.2018 | Open |
-| 2  | Flusk will be used for web server. Preparations will be done for this. | Umut Seven & Kağan Kayaalp | 13.10.2018 | Open |
+| 2  | Flask will be used for web server. Preparations will be done for this. | Umut Seven & Kağan Kayaalp | 13.10.2018 | Open |
 | 3  | Plan will be  created.| Deniz Güngör | 11.10.2018 | Open |Deniz Güngör | 13.10.2018 | Open |
 | 3  | Travis will be used for CI tool. Preparations will be done. |Alan Endersoy  | 13.10.2018 | Open |
 | 3  | AWS will be used.| Alan Endersoy | 20.10.2018 | Open |Deniz Güngör | 13.10.2018 | Open |
