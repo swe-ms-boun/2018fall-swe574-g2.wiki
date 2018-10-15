@@ -26,6 +26,7 @@
 | 7  | Project logo will be created. | Deniz Gungor & Umut Seven | 20.10.2018 | Open |
 | 8  | Plan will be  created.| Deniz Güngör | 11.10.2018 | Open |Deniz Güngör | 13.10.2018 | In-Progress |
 | 9  | Travis will be used for CI tool. Preparations will be done. |Alan Endersoy  | 13.10.2018 | In-Progress |
+| 10  | Test research issue will be opened.| Deniz Güngör | 11.10.2018 | Open |
 
 
 ## **Minutes of Meeting-2**
@@ -52,5 +53,4 @@
 
 
 <a href="https://ibb.co/hiiWZU"><img height="350" width="350" src="http://i65.tinypic.com/2jajn9i.jpg" alt="IMG_0213" border="0"></a>
-
 
