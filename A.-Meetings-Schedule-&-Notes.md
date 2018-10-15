@@ -46,7 +46,7 @@
 | 2  | Flask will be used for web server. Preparations will be done for this. | Umut Seven & Kağan Kayaalp | 13.10.2018 | Done |
 | 3  | Plan will be  created.| Deniz Güngör | 11.10.2018 | Open |Deniz Güngör | 13.10.2018 | In-Progress |
 | 3  | Travis will be used for CI tool. Preparations will be done. |Alan Endersoy  | 13.10.2018 | In-Progress |
-| 3  | AWS will be used.| Alan Endersoy | 20.10.2018 | Open |Deniz Güngör | 13.10.2018 | Cancelled |
+| 3  | AWS will be used.| Alan Endersoy | 20.10.2018 | Open |Deniz Güngör | 13.10.2018 | Cancelled|
 | 3  | Test research issue will be opened.| Deniz Güngör | 11.10.2018 | Open |
 | 3  | Requirements will be reviewed| Umut Seven & Deniz Güngör & Kağan Kayaalp & Alan Endersoy| 11.10.2018 | Closed |
 
