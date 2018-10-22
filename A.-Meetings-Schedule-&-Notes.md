@@ -5,6 +5,10 @@
 | 3             |  13/10/2018 7:00 PM | Technology, requirement review  | Please check the MoM-3 | 
 | 4             |  21/10/2018 7:00 PM | Technology, requirement review  | Please check the MoM-4 | 
 
+
+**Please check out the "Issues Page" for deadline and status of action items.
+
+
 ## **Minutes of Meeting-4**
 **Participants:** Mehmet Kağan Kayaalp, Deniz Güngör, Yasser El Kabbout, Alan Endersoy
 
