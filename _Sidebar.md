@@ -10,7 +10,7 @@
 
 :dart: **[6. Project Plan](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/6.-Project-Plan)**
 
-✅ **[7. Testing]()**
+✅ **[7. Testing](https://github.com/swe-ms-boun/2018fall-swe574-g2/wiki/7.-Testing)**
 
 :moneybag: **[8. Project Market Analysis]()**
 
